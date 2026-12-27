@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOONLIT 달빛 무드 캔들 200g — 가상 데모 샘플 상세페이지 (포트폴리오 샘플 열람)</title>
+<style>
+@font-face{font-family:'Pretendard';font-weight:400;font-style:normal;font-display:swap;src:url('assets/fonts/Pretendard-Regular.woff2') format('woff2');}
+@font-face{font-family:'Pretendard';font-weight:500;font-style:normal;font-display:swap;src:url('assets/fonts/Pretendard-Medium.woff2') format('woff2');}
+@font-face{font-family:'Pretendard';font-weight:600;font-style:normal;font-display:swap;src:url('assets/fonts/Pretendard-SemiBold.woff2') format('woff2');}
+@font-face{font-family:'Pretendard';font-weight:700;font-style:normal;font-display:swap;src:url('assets/fonts/Pretendard-Bold.woff2') format('woff2');}
+@font-face{font-family:'Pretendard';font-weight:800;font-style:normal;font-display:swap;src:url('assets/fonts/Pretendard-ExtraBold.woff2') format('woff2');}
+@font-face{font-family:'Pretendard';font-weight:900;font-style:normal;font-display:swap;src:url('assets/fonts/Pretendard-Black.woff2') format('woff2');}
+
+:root{
+  --ink:#15110E;
+  --espresso:#241B15;
+  --cream:#F6EFE4;
+  --cream2:#EFE6D7;
+  --sand:#E4D6C0;
+  --amber:#D9A05B;
+  --amber2:#B47E45;
+  --sage:#93A585;
+  --muted:#8C8175;
+  --line:#DCD0BE;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#DCD3C4}
+body{
+  width:860px;margin:0 auto;background:var(--cream);color:var(--ink);
+  font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  letter-spacing:-0.01em;word-break:keep-all;overflow-wrap:break-word;
+}
+img,svg{display:block}
+section{position:relative;overflow:hidden}
+.wrap{padding:0 64px}
+
+/* ===== 데모 표시 바 ===== */
+.demo-bar{
+  background:#1B1512;color:#F1E5D2;font-size:13.5px;font-weight:600;letter-spacing:0.01em;
+  padding:12px 28px;display:flex;align-items:center;justify-content:space-between;
+}
+.demo-bar b{color:var(--amber);font-weight:800}
+.demo-bar span{color:#B5A896;font-weight:500}
+
+/* ===== HERO ===== */
+.hero{
+  background:
+    radial-gradient(520px 420px at 74% 44%, rgba(217,160,91,.20), rgba(217,160,91,0) 70%),
+    linear-gradient(158deg,#1D1612 0%,#14100D 58%,#211811 100%);
+  color:#F7EFE2;padding:30px 56px 56px;
+}
+.hero-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:46px}
+.logo{font-size:24px;font-weight:900;letter-spacing:0.18em}
+.badge-demo{
+  font-size:12.5px;font-weight:600;color:#E9D9BF;border:1px solid rgba(233,217,191,.35);
+  border-radius:999px;padding:6px 14px;letter-spacing:0.02em;
+}
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:20px;align-items:center}
+.hero-eyebrow{font-size:13px;font-weight:700;letter-spacing:0.22em;color:var(--amber);margin-bottom:18px}
+.hero h1{font-size:60px;font-weight:800;line-height:1.13;letter-spacing:-0.04em}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero-sub{margin-top:22px;font-size:19px;font-weight:500;color:#D9CDBC;line-height:1.55}
+.hero-price{margin-top:34px;display:flex;align-items:baseline;gap:12px}
+.hero-price .num{font-size:34px;font-weight:800;letter-spacing:-0.02em}
+.hero-price .cap{font-size:12.5px;color:#9E9282;font-weight:500}
+.hero-chips{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+.hero-chips span{
+  font-size:13px;font-weight:600;padding:8px 13px;border-radius:999px;
+  background:rgba(247,239,226,.08);border:1px solid rgba(247,239,226,.16);color:#EFE3D0;
+}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto}
+
+/* ===== WHY ===== */
+.why{background:var(--cream);padding:92px 64px 88px}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:0.22em;color:var(--amber2);margin-bottom:16px}
+h2{font-size:42px;font-weight:800;line-height:1.24;letter-spacing:-0.035em}
+.why .lead{margin-top:22px;font-size:18px;line-height:1.75;color:#4E4438;max-width:640px;font-weight:500}
+.why-cards{margin-top:46px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.why-card{background:#FBF7EF;border:1px solid var(--line);border-radius:20px;padding:28px 24px 30px}
+.why-card .dot{width:38px;height:38px;border-radius:12px;background:var(--espresso);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.why-card h3{font-size:20px;font-weight:800;letter-spacing:-0.02em}
+.why-card p{margin-top:10px;font-size:15px;line-height:1.6;color:#6A5E50;font-weight:500}
+
+/* ===== POINT ===== */
+.point{padding:90px 64px 92px}
+.point.light{background:#FBF7EF}
+.point.dark{background:linear-gradient(160deg,#1C1511 0%,#14100D 100%);color:#F5ECDE}
+.point.dark .eyebrow{color:var(--amber)}
+.point.dark p{color:#CFC2B0}
+.point-head{display:flex;align-items:flex-start;gap:26px;margin-bottom:44px}
+.num{font-size:64px;font-weight:900;line-height:1;color:var(--amber);letter-spacing:-0.04em;flex:none;padding-top:4px}
+.point-head h2{font-size:40px}
+.point-body{font-size:18px;line-height:1.75;color:#4E4438;font-weight:500;max-width:660px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.check-list{margin-top:26px;list-style:none}
+.check-list li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;font-weight:600;color:#3A3128;padding:11px 0;border-bottom:1px dashed var(--line)}
+.check-list li:last-child{border-bottom:0}
+.check-list .tick{flex:none;width:22px;height:22px;border-radius:50%;background:var(--sage);display:flex;align-items:center;justify-content:center;margin-top:1px}
+
+.ill{width:100%;height:auto}
+
+/* 45시간 */
+.hours{display:flex;align-items:flex-end;gap:18px;margin-bottom:10px}
+.hours .big{font-size:150px;font-weight:900;line-height:.86;letter-spacing:-0.06em;color:var(--amber)}
+.hours .unit{font-size:34px;font-weight:800;padding-bottom:14px;color:#EADBC5}
+.dots{
+  margin-top:36px;height:82px;border-radius:16px;border:1px solid rgba(240,226,203,.16);
+  background-color:rgba(240,226,203,.05);
+  background-image:radial-gradient(circle at center, var(--amber) 5px, rgba(0,0,0,0) 6px);
+  background-size:calc(100% / 15) 27px;background-position:0 2px;
+  width:100%;max-width:560px;padding:0 14px;background-clip:padding-box;
+}
+.dots-cap{margin-top:12px;font-size:14px;color:#B6A894;font-weight:600;letter-spacing:0.02em}
+
+/* scent pyramid */
+.pyramid{margin-top:8px;display:flex;flex-direction:column;gap:12px}
+.note-row{
+  display:grid;grid-template-columns:118px 1fr;gap:22px;align-items:center;
+  background:#FBF7EF;border:1px solid var(--line);border-radius:18px;padding:22px 26px;
+}
+.note-row .tag{font-size:12px;font-weight:800;letter-spacing:0.16em;color:#FBF7EF;background:var(--amber2);border-radius:999px;padding:7px 0;text-align:center}
+.note-row .scents{font-size:22px;font-weight:800;letter-spacing:-0.02em}
+.note-row .desc{font-size:14.5px;color:#6A5E50;font-weight:500;margin-top:4px}
+.note-row:nth-child(2){margin-left:28px}
+.note-row:nth-child(3){margin-left:56px}
+
+/* ===== HOW TO ===== */
+.howto{background:#FBF7EF;padding:90px 64px 96px}
+.steps{margin-top:46px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{position:relative;background:var(--cream);border:1px solid var(--line);border-radius:22px;padding:30px 26px 30px}
+.step .sn{font-size:13px;font-weight:800;letter-spacing:0.14em;color:var(--amber2)}
+.step h3{margin-top:14px;font-size:21px;font-weight:800;line-height:1.35;letter-spacing:-0.02em}
+.step p{margin-top:10px;font-size:15px;line-height:1.65;color:#6A5E50;font-weight:500}
+.step .glyph{margin-top:24px;width:44px;height:44px;border-radius:14px;background:var(--espresso);display:flex;align-items:center;justify-content:center}
+
+/* ===== SPEC ===== */
+.spec{background:var(--cream);padding:90px 64px 92px}
+.spec-note{
+  display:inline-block;font-size:12.5px;font-weight:700;color:#5E5244;background:#EBDFCB;
+  padding:6px 12px;border-radius:8px;margin-bottom:16px;letter-spacing:0.01em;
+}
+table.spec-table{width:100%;border-collapse:collapse;margin-top:34px;background:#FBF7EF;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.spec-table th,.spec-table td{padding:18px 22px;text-align:left;font-size:15.5px;border-bottom:1px solid var(--line);vertical-align:top}
+.spec-table tr:last-child th,.spec-table tr:last-child td{border-bottom:0}
+.spec-table th{width:190px;font-weight:700;color:#5E5244;background:#F4EBDD}
+.spec-table td{font-weight:600;color:#2B231B}
+
+/* ===== SAFETY ===== */
+.safety{background:#F1E4D2;padding:70px 64px 76px}
+.safety .box{background:#FBF7EF;border:1px solid #DCCBB2;border-radius:22px;padding:36px 38px}
+.safety h2{font-size:30px}
+.safety ul{margin-top:24px;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 28px}
+.safety li{position:relative;padding-left:20px;font-size:15.5px;line-height:1.6;color:#4E4438;font-weight:500}
+.safety li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;border-radius:50%;background:var(--amber2)}
+
+/* ===== SHIPPING ===== */
+.ship{background:#FBF7EF;padding:78px 64px 84px}
+.ship-grid{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ship-card{border:1px solid var(--line);border-radius:18px;padding:26px 28px;background:var(--cream)}
+.ship-card h3{font-size:18px;font-weight:800}
+.ship-card p{margin-top:8px;font-size:15px;line-height:1.65;color:#6A5E50;font-weight:500}
+
+/* ===== CLOSING ===== */
+.closing{
+  background:radial-gradient(520px 360px at 50% 30%, rgba(217,160,91,.22), rgba(217,160,91,0) 70%),linear-gradient(170deg,#1C1511 0%,#120F0C 100%);
+  color:#F6EDDF;padding:100px 64px 64px;text-align:center;
+}
+.closing .kicker{font-size:13px;font-weight:800;letter-spacing:0.24em;color:var(--amber)}
+.closing h2{margin-top:18px;font-size:56px;line-height:1.16;color:#F8F0E1}
+.closing .brandline{margin-top:30px;font-size:18px;font-weight:800;letter-spacing:0.22em;color:#EBDDC8}
+.closing .stamp{margin:34px auto 0;display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:#CBBFAE;border:1px dashed rgba(203,191,174,.45);border-radius:999px;padding:8px 16px}
+.disclaimer{
+  margin-top:54px;border-top:1px solid rgba(240,226,203,.14);padding-top:26px;
+  font-size:12.5px;line-height:1.75;color:#9E9282;text-align:left;font-weight:500;
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">
+  <span><b>가상 데모 샘플</b> · 실제로 판매하는 상품이 아닙니다</span>
+  <span>포트폴리오 예시 · 상세페이지 1종</span>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-top">
+    <div class="logo">MOONLIT</div>
+    <div class="badge-demo">가상 데모 브랜드 · 실제 판매 아님</div>
+  </div>
+
+  <div class="hero-grid">
+    <div>
+      <div class="hero-eyebrow">SAGE &amp; CEDARWOOD · No.07</div>
+      <h1>달이 뜨는 시간,<br>방 안의 공기가<br><em>바뀝니다.</em></h1>
+      <p class="hero-sub">달빛 무드 캔들 200g<br>세이지 &amp; 시더우드</p>
+      <div class="hero-price">
+        <span class="num">32,900원</span>
+        <span class="cap">가상 가격 · 실제 결제 없음</span>
+      </div>
+      <div class="hero-chips">
+        <span>100% 소이왁스</span>
+        <span>약 45시간 연소</span>
+        <span>천연 에센셜 블렌드</span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <svg viewBox="0 0 520 440" role="img" aria-label="달빛 무드 캔들 일러스트 (가상)">
+        <defs>
+          <radialGradient id="glow" cx="50%" cy="40%" r="52%">
+            <stop offset="0%" stop-color="#FFD79A" stop-opacity=".70"/>
+            <stop offset="38%" stop-color="#E8A756" stop-opacity=".26"/>
+            <stop offset="100%" stop-color="#E8A756" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="jar" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#2E221A"/>
+            <stop offset="16%" stop-color="#5A4431"/>
+            <stop offset="44%" stop-color="#2B2019"/>
+            <stop offset="80%" stop-color="#463528"/>
+            <stop offset="100%" stop-color="#1F1712"/>
+          </linearGradient>
+          <linearGradient id="wax" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F5E5C9"/>
+            <stop offset="1" stop-color="#D7BB93"/>
+          </linearGradient>
+          <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0" stop-color="#FFB347"/>
+            <stop offset=".55" stop-color="#FFD26B"/>
+            <stop offset="1" stop-color="#FFF1C4"/>
+          </linearGradient>
+          <filter id="blur16"><feGaussianBlur stdDeviation="16"/></filter>
+          <filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+        </defs>
+
+        <circle cx="260" cy="160" r="200" fill="url(#glow)"/>
+        <ellipse cx="262" cy="404" rx="146" ry="15" fill="#000" opacity=".45" filter="url(#blur16)"/>
+
+        <!-- jar body -->
+        <rect x="152" y="186" width="216" height="214" rx="24" fill="url(#jar)"/>
+        <!-- rim -->
+        <rect x="146" y="168" width="228" height="30" rx="12" fill="#2C2119"/>
+        <rect x="146" y="168" width="228" height="9" rx="4.5" fill="#5C4633" opacity=".8"/>
+        <!-- wax -->
+        <ellipse cx="260" cy="190" rx="96" ry="12" fill="url(#wax)"/>
+        <ellipse cx="260" cy="189" rx="60" ry="6" fill="#FFF3DC" opacity=".55"/>
+        <!-- wick -->
+        <rect x="258.5" y="160" width="3.5" height="30" rx="1.7" fill="#241810"/>
+        <!-- flame glow -->
+        <circle cx="260" cy="132" r="58" fill="#FFC56A" opacity=".55" filter="url(#blur16)"/>
+        <!-- flame -->
+        <path d="M260 76 C 289 116, 286 152, 260 168 C 234 152, 231 116, 260 76 Z" fill="url(#flame)"/>
+        <path d="M260 120 C 273 138, 272 154, 260 164 C 248 154, 247 138, 260 120 Z" fill="#FFF7DF" opacity=".9"/>
+        <!-- label -->
+        <rect x="184" y="242" width="152" height="118" rx="7" fill="#F4EAD9"/>
+        <rect x="184" y="242" width="152" height="118" rx="7" fill="none" stroke="#D8C6A8" stroke-width="1.5"/>
+        <text x="260" y="277" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="22" font-weight="900" letter-spacing="4" fill="#241B15">MOONLIT</text>
+        <line x1="206" y1="289" x2="314" y2="289" stroke="#B9A483" stroke-width="1"/>
+        <text x="260" y="309" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#7A6A55">SAGE &amp; CEDARWOOD</text>
+        <text x="260" y="330" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#9A8A73">SOY WAX · 200g · 45H</text>
+        <text x="260" y="347" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#B3A28B">No.07</text>
+        <!-- jar highlight -->
+        <rect x="164" y="206" width="9" height="168" rx="4.5" fill="#FFFFFF" opacity=".09"/>
+        <rect x="346" y="214" width="5" height="140" rx="2.5" fill="#FFFFFF" opacity=".05"/>
+        <!-- moon -->
+        <circle cx="430" cy="84" r="26" fill="#F2E3C6" opacity=".85"/>
+        <circle cx="419" cy="78" r="23" fill="#17120F"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="why">
+  <div class="eyebrow">WHY MOONLIT</div>
+  <h2>향은, 기억을 데려옵니다.</h2>
+  <p class="lead">하루의 끝에 불을 붙이는 10분. 방 안의 공기가 천천히 바뀌는 동안, 오늘의 소음도 조금씩 잦아듭니다. 문릿은 일상에 작은 의식을 더하는 향을 만듭니다. <span style="color:#9A8C7B;font-size:13px">(가상 브랜드 소개 문구)</span></p>
+
+  <div class="why-cards">
+    <div class="why-card">
+      <div class="dot">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="#D9A05B" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </div>
+      <h3>퇴근 후 10분</h3>
+      <p>불을 끄고, 향에 집중하는 짧은 휴식</p>
+    </div>
+    <div class="why-card">
+      <div class="dot">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" stroke="#D9A05B" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>잠들기 전</h3>
+      <p>조명을 낮추고 천천히 가라앉는 시간</p>
+    </div>
+    <div class="why-card">
+      <div class="dot">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 11.5 12 5l8 6.5V20a1 1 0 0 1-1 1h-4v-5H9v5H5a1 1 0 0 1-1-1v-8.5Z" stroke="#D9A05B" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>손님이 오는 날</h3>
+      <p>집에 들어서는 순간의 첫인상</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POINT 01 ============ -->
+<section class="point light">
+  <div class="point-head">
+    <div class="num">01</div>
+    <div>
+      <div class="eyebrow">SOY WAX</div>
+      <h2>그을음 적은,<br>100% 식물성 소이왁스</h2>
+    </div>
+  </div>
+
+  <div class="split">
+    <div>
+      <p class="point-body">석유계 파라핀 대신 대두에서 얻은 소이왁스를 사용합니다. 낮은 온도에서 천천히 녹아, 은은하게 퍼지는 향이 특징입니다. <span style="color:#9A8C7B;font-size:13px">(가상 제품 설명)</span></p>
+      <ul class="check-list">
+        <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#FBF7EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>식물성 소이왁스 100%</li>
+        <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#FBF7EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>그을음이 적고 은은한 확산</li>
+        <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#FBF7EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>용기 바닥까지 깨끗하게</li>
+      </ul>
+    </div>
+    <div>
+      <svg class="ill" viewBox="0 0 360 320" role="img" aria-label="소이왁스 일러스트 (가상)">
+        <defs>
+          <linearGradient id="leafg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#A9BC9A"/><stop offset="1" stop-color="#6F8762"/>
+          </linearGradient>
+        </defs>
+        <circle cx="180" cy="160" r="130" fill="#EFE6D7"/>
+        <circle cx="180" cy="160" r="96" fill="none" stroke="#D9CCB8" stroke-width="1.5" stroke-dasharray="3 7"/>
+        <!-- big leaf -->
+        <path d="M180 236 C 118 196, 108 128, 176 68 C 246 126, 240 198, 180 236 Z" fill="url(#leafg)"/>
+        <path d="M180 230 C 178 186, 178 140, 177 78" stroke="#F4EFE3" stroke-width="2.5" stroke-linecap="round" fill="none" opacity=".8"/>
+        <path d="M178 170 C 156 160, 140 146, 130 128" stroke="#F4EFE3" stroke-width="2" stroke-linecap="round" fill="none" opacity=".55"/>
+        <path d="M179 150 C 201 142, 217 128, 227 110" stroke="#F4EFE3" stroke-width="2" stroke-linecap="round" fill="none" opacity=".55"/>
+        <path d="M178 196 C 156 188, 140 174, 132 160" stroke="#F4EFE3" stroke-width="2" stroke-linecap="round" fill="none" opacity=".45"/>
+        <path d="M180 198 C 202 190, 218 178, 226 164" stroke="#F4EFE3" stroke-width="2" stroke-linecap="round" fill="none" opacity=".45"/>
+        <!-- droplets -->
+        <circle cx="288" cy="92" r="13" fill="#D9A05B" opacity=".85"/>
+        <circle cx="304" cy="130" r="6" fill="#D9A05B" opacity=".55"/>
+        <circle cx="64" cy="250" r="9" fill="#93A585" opacity=".8"/>
+        <circle cx="52" cy="222" r="4.5" fill="#93A585" opacity=".55"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POINT 02 ============ -->
+<section class="point dark">
+  <div class="point-head">
+    <div class="num">02</div>
+    <div>
+      <div class="eyebrow">45 HOURS</div>
+      <h2 style="color:#F7EFE2">하루 1시간이면,<br>45일 동안.</h2>
+    </div>
+  </div>
+
+  <div class="hours">
+    <span class="big">45</span>
+    <span class="unit">시간 · 200g</span>
+  </div>
+  <p class="point-body" style="max-width:620px">짧게 자주 태우기보다, 한 번에 2~3시간씩 꾸준히 태울 때 향이 가장 고르게 퍼집니다. 200g 대용량으로 약 45시간 동안 사용할 수 있습니다. <span style="color:#8F8475;font-size:13px">(가상 예시 기준)</span></p>
+
+  <div class="dots" aria-hidden="true"></div>
+  <div class="dots-cap">1일 1시간 × 45일 = 약 45시간</div>
+</section>
+
+<!-- ============ POINT 03 ============ -->
+<section class="point light">
+  <div class="point-head">
+    <div class="num">03</div>
+    <div>
+      <div class="eyebrow">SCENT PYRAMID</div>
+      <h2>세 겹으로 이어지는<br>세이지 &amp; 시더우드</h2>
+    </div>
+  </div>
+
+  <div class="pyramid">
+    <div class="note-row">
+      <div class="tag">TOP</div>
+      <div>
+        <div class="scents">세이지 · 베르가못</div>
+        <div class="desc">풀잎을 꺾은 듯한 산뜻한 첫인상</div>
+      </div>
+    </div>
+    <div class="note-row">
+      <div class="tag">MIDDLE</div>
+      <div>
+        <div class="scents">시더우드 · 라벤더</div>
+        <div class="desc">차분하게 가라앉는 나무결의 중심</div>
+      </div>
+    </div>
+    <div class="note-row">
+      <div class="tag">BASE</div>
+      <div>
+        <div class="scents">앰버 · 화이트 머스크</div>
+        <div class="desc">오래도록 포근하게 남는 잔향</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW TO USE ============ -->
+<section class="howto">
+  <div class="eyebrow">HOW TO USE</div>
+  <h2>처음 불을 붙일 때,<br>이 세 가지만 기억하세요.</h2>
+
+  <div class="steps">
+    <div class="step">
+      <div class="sn">STEP 01</div>
+      <h3>심지를 J자 5mm로<br>잘라 주세요</h3>
+      <p>불을 붙이기 전 심지를 짧게 잘라 주면 그을음이 적고, 고르게 탑니다.</p>
+      <div class="glyph">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 4 3 12l4 8M17 4l4 8-4 8M9 12h6" stroke="#D9A05B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+    <div class="step">
+      <div class="sn">STEP 02</div>
+      <h3>첫 연소는<br>2시간 이상</h3>
+      <p>왁스 표면이 가장자리까지 고르게 녹아야 다음 연소에 터널이 생기지 않습니다.</p>
+      <div class="glyph">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="13" r="7.5" stroke="#D9A05B" stroke-width="1.9"/><path d="M12 9v4l2.5 1.8M9 2.5h6" stroke="#D9A05B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+    <div class="step">
+      <div class="sn">STEP 03</div>
+      <h3>한 번에 2~3시간,<br>45시간 이내</h3>
+      <p>장시간 연소는 피하고, 사용 후에는 심지를 세워 두세요.</p>
+      <div class="glyph">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21c4 0 6.5-2.7 6.5-6.3C18.5 10 14.5 6 12 3c-2.5 3-6.5 7-6.5 11.7C5.5 18.3 8 21 12 21Z" stroke="#D9A05B" stroke-width="1.9" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPEC ============ -->
+<section class="spec">
+  <div class="spec-note">상품 정보 · 가상 예시</div>
+  <h2>MOONLIT 달빛 무드 캔들</h2>
+
+  <table class="spec-table">
+    <tbody>
+      <tr><th>제품명</th><td>달빛 무드 캔들 200g (가상)</td></tr>
+      <tr><th>향</th><td>세이지 &amp; 시더우드</td></tr>
+      <tr><th>용량 / 연소시간</th><td>200g · 약 45시간</td></tr>
+      <tr><th>사이즈</th><td>지름 85mm × 높이 95mm</td></tr>
+      <tr><th>왁스 / 심지</th><td>100% 소이왁스 · 면 심지</td></tr>
+      <tr><th>구성</th><td>캔들 본품 1개</td></tr>
+      <tr><th>사용기한</th><td>개봉 후 12개월 이내</td></tr>
+      <tr><th>제조 · 판매</th><td>가상 데모 브랜드 MOONLIT (실제 제품 아님)</td></tr>
+      <tr><th>가격</th><td>32,900원 (가상 가격)</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ SAFETY ============ -->
+<section class="safety">
+  <div class="box">
+    <h2>사용 시 주의사항</h2>
+    <ul>
+      <li>불이 붙은 상태에서 자리를 비우지 마세요.</li>
+      <li>어린이·반려동물의 손에 닿지 않는 곳에 두세요.</li>
+      <li>가연물 주변, 바람이 강한 곳에서는 사용하지 마세요.</li>
+      <li>유리 용기가 뜨거워질 수 있으니 화상에 주의하세요.</li>
+      <li>잔여 왁스가 1cm 이하일 때는 사용을 중지하세요.</li>
+      <li>직사광선과 고온을 피해 서늘한 곳에 보관하세요.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ SHIPPING ============ -->
+<section class="ship">
+  <div class="eyebrow">DELIVERY &amp; FAQ</div>
+  <h2>배송 · 교환 안내</h2>
+  <div class="ship-grid">
+    <div class="ship-card">
+      <h3>배송 안내 <span style="font-size:12px;color:#9A8C7B">(가상 예시)</span></h3>
+      <p>평일 오후 2시 이전 주문 시 영업일 기준 1~3일 내 출고됩니다. 제주·도서산간 지역은 추가 배송 기간이 소요될 수 있습니다.</p>
+    </div>
+    <div class="ship-card">
+      <h3>교환 · 환불 안내 <span style="font-size:12px;color:#9A8C7B">(가상 예시)</span></h3>
+      <p>단순 변심은 수령 후 7일 이내, 상품을 사용하지 않은 상태에 한해 가능합니다. 불량 상품은 수령 후 30일 이내 교환·환불을 지원합니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLOSING ============ -->
+<section class="closing">
+  <div class="kicker">MOONLIT · No.07</div>
+  <h2>오늘 밤,<br>달빛 한 조각.</h2>
+  <div class="brandline">MOONLIT</div>
+  <div class="stamp">가상 데모 샘플 · 실제 판매 상품이 아닙니다</div>
+
+  <div class="disclaimer">
+    이 페이지는 포트폴리오 데모용으로 제작된 <b style="color:#CBBFAE">가상 브랜드 상세페이지 샘플</b>입니다. 브랜드·상품·가격·효과 등 모든 내용이 가상이며, 실제 판매 상품과 무관합니다.
+    모든 이미지와 아이콘은 CSS와 자체 제작 SVG로만 구성되어 외부 사진·이미지 라이선스가 없습니다. · 폰트: Pretendard (SIL Open Font License 1.1) · 제작: 2026-12-27
+  </div>
+</section>
+
+</body>
+</html>
